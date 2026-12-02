@@ -4,6 +4,30 @@
 {
   "roms": [
     {
+      "file_name": "lineage-24.0-20261129-UNOFFICIAL-omer-courbet.zip",
+      "rom_type": "LineageOS (Omer)",
+      "android_version": "17",
+      "version": "24.0",
+      "date": "2026-11-29",
+      "status": "Stable",
+      "root_method": "None",
+      "whats_new": [
+        "Synced with latest los source.",
+        "Anti-aliasing overlays are refined.",
+        "Statusbar overlays are refined.",
+        "Color calibrations are changed.",
+        "Brightness curve is made the same with stock.",
+        "Miuicam night mode is fixed and system is returned back to default malloc lib thanks to lemezohaib."
+      ],
+      "download_url": "https://drive.google.com/file/d/1siHevq58SZg6hjNlsyekyWJ_eocJUT1q/view?usp=sharing",
+      "tips": [
+        {
+          "label": "Open the LineageOS (Omer) flashing guide",
+          "url": "/flashing-guide/lineageos"
+        }
+      ]
+    },
+    {
       "file_name": "lineage-24.0-20261124-UNOFFICIAL-omer-courbet.zip",
       "rom_type": "LineageOS (Omer)",
       "android_version": "17",
@@ -14,7 +38,13 @@
       "whats_new": [
         "Synced with latest LOS source."
       ],
-      "download_url": "https://drive.google.com/file/d/1VSDQR03nstVQ_PPSKcFkw_yoOjux77Kz/view?usp=sharing"
+      "download_url": "https://drive.google.com/file/d/1VSDQR03nstVQ_PPSKcFkw_yoOjux77Kz/view?usp=sharing",
+      "tips": [
+        {
+          "label": "Open the LineageOS (Omer) flashing guide",
+          "url": "/flashing-guide/lineageos"
+        }
+      ]
     },
     {
       "file_name": "PixelOS_courbet-17.0-20261103-0015.zip",
